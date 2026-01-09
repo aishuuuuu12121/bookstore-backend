@@ -1,0 +1,10 @@
+const mongoose = require('mongoose')
+
+mongoose.connect(process.env.DBconnectionString).then(res=>{
+    console.log("MongoDB Connect...");
+    
+})
+.catch(err=>{
+    console.log("MongoDB connection error"+err);
+    
+})
